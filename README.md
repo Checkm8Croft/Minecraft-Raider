@@ -2,9 +2,14 @@
 
 A tool for converting Tomb Raider's OBJ rooms geometry to schematics for Minecraft
 
-## Extracting Rooms from a Tomb Raider level
+## Converting Tomb Raider levels into OBJ and MTL files
 
-First of all make sure to have Tomb Editor and the prj file of the level, once opened, go to the 2D editor, press CTRL+A, right click on any room and click on Export Rooms
+Follow these steps for converting an OG Tomb Raider level or also your custom level into OBJ and MTL
+
+- Extract the geometry from the level with my tool [PRJ2-Extractor](https://github.com/Checkm8Croft/PRJ2-Extractor)
+- Convert the extracted prj2 into obj and mtl with tool [PRJ2-OBJ](https://github.com/Checkm8Croft/PRJ2-OBJ)
+
+> If you arleady have the prj2 of your custom level, on TombEditor you can simply go to 2D view, hold CTRL+A, right click on any room and click on `Extract Rooms`
 
 ## Usage
 
