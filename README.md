@@ -11,6 +11,8 @@ Follow these steps for converting an OG Tomb Raider level or also your custom le
 
 > If you arleady have the prj2 of your custom level, on TombEditor you can simply go to 2D view, hold CTRL+A, right click on any room and click on `Extract Rooms`
 
+This program can run on any platform, but the Tomb Raider level conversion progress, for now must be done from Windows
+
 ## Usage
 
 Download the app from the releases or run it manually by following the steps below
